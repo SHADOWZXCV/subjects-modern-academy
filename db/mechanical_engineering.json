@@ -4,6 +4,7 @@
       "semester": 1,
       "id": "MNFn003",
       "subjectName": "Principles of Production Engineering",
+      "subjectNameAr": "مبادئ هندسة الإنتاج",
       "creditHours": 3,
       "requirements": []
     },
@@ -11,6 +12,7 @@
       "semester": 1,
       "id": "MNFn001",
       "subjectName": "Engineering Graphics-1",
+      "subjectNameAr": "رسم هندسي 1 (تخطيطات هندسية 1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -18,6 +20,7 @@
       "semester": 1,
       "id": "MECn001",
       "subjectName": "Mechanics-1",
+      "subjectNameAr": "ميكانيكا (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -25,6 +28,7 @@
       "semester": 1,
       "id": "CHEn001",
       "subjectName": "Chemistry",
+      "subjectNameAr": "الكيمياء",
       "creditHours": 3,
       "requirements": []
     },
@@ -32,6 +36,7 @@
       "semester": 1,
       "id": "PHYn001",
       "subjectName": "Physics-1",
+      "subjectNameAr": "فيزياء (1)",
       "creditHours": 3,
       "requirements": []
     },
@@ -39,6 +44,7 @@
       "semester": 1,
       "id": "MTHn001",
       "subjectName": "Mathematics-1 (Algebra and Calculus)",
+      "subjectNameAr": "رياضيات 1 (الجبر وعلم التفاضل)",
       "creditHours": 3,
       "requirements": []
     },
@@ -46,6 +52,7 @@
       "semester": 1,
       "id": "GENn042",
       "subjectName": "English Language",
+      "subjectNameAr": "لغة إنجليزية",
       "creditHours": 2,
       "requirements": []
     }
@@ -55,6 +62,7 @@
       "semester": 2,
       "id": "MNFn002",
       "subjectName": "Engineering Graphics-2",
+      "subjectNameAr": "رسم هندسي 2 (تخطيطات هندسية 2)",
       "creditHours": 2,
       "requirements": ["MNFn001"]
     },
@@ -62,6 +70,7 @@
       "semester": 2,
       "id": "MECn002",
       "subjectName": "Mechanics-2",
+      "subjectNameAr": "ميكانيكا (2)",
       "creditHours": 2,
       "requirements": ["MECn001"]
     },
@@ -69,6 +78,7 @@
       "semester": 2,
       "id": "CMPn010",
       "subjectName": "Program Design and Computer Languages",
+      "subjectNameAr": "تصميم البرامج ولغات الحاسب",
       "creditHours": 4,
       "requirements": []
     },
@@ -76,6 +86,7 @@
       "semester": 2,
       "id": "PHYn002",
       "subjectName": "Physics-2",
+      "subjectNameAr": "فيزياء (2)",
       "creditHours": 3,
       "requirements": ["PHYn001"]
     },
@@ -83,6 +94,7 @@
       "semester": 2,
       "id": "MTHn002",
       "subjectName": "Mathematics-2",
+      "subjectNameAr": "رياضيات 2 (التكامل والهندسة التحليلية)",
       "creditHours": 3,
       "requirements": ["MTHn001"]
     },
@@ -90,6 +102,7 @@
       "semester": 2,
       "id": "GENn041",
       "subjectName": "Contemporary Social Issues",
+      "subjectNameAr": "قضايا اجتماعية معاصرة",
       "creditHours": 2,
       "requirements": []
     },
@@ -97,6 +110,7 @@
       "semester": 2,
       "id": "GENn043",
       "subjectName": "History of Engineering and Technology",
+      "subjectNameAr": "تاريخ الهندسة والتكنولوجيا",
       "creditHours": 2,
       "requirements": []
     }
@@ -107,6 +121,7 @@
       "type": 1,
       "id": "MNFn060",
       "subjectName": "Summer Training for level zero",
+      "subjectNameAr": "التدريب الصيفي للمستوى صفر",
       "creditHours": 2,
       "requirements": []
     }
@@ -116,6 +131,7 @@
       "semester": 3,
       "id": "MNFn111",
       "subjectName": "Mechanics of Materials",
+      "subjectNameAr": "ميكانيكا المواد",
       "creditHours": 3,
       "requirements": ["MECn001"]
     },
@@ -123,6 +139,7 @@
       "semester": 3,
       "id": "MNFn112",
       "subjectName": "Fundamentals of Material Science",
+      "subjectNameAr": "أساسيات علم المواد",
       "creditHours": 3,
       "requirements": []
     },
@@ -130,6 +147,7 @@
       "semester": 3,
       "id": "MNFn113",
       "subjectName": "Mechanics of Machines-1",
+      "subjectNameAr": "ميكانيكا الآلات (1)",
       "creditHours": 2,
       "requirements": ["MECn002"]
     },
@@ -137,6 +155,7 @@
       "semester": 3,
       "id": "MNFn114",
       "subjectName": "Machine Drawing-1",
+      "subjectNameAr": "رسم ماكينات (1)",
       "creditHours": 3,
       "requirements": ["MNFn002", "MNFn060"]
     },
@@ -144,6 +163,7 @@
       "semester": 3,
       "id": "MTHn103",
       "subjectName": "Mathematics-3 (Differential Equations and Transforms)",
+      "subjectNameAr": "رياضيات 3 (المعادلات التفاضلية والتحويلات)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -151,6 +171,7 @@
       "semester": 3,
       "id": "GENn142a",
       "subjectName": "Technical Report Writing.",
+      "subjectNameAr": "كتابة تقارير فنية",
       "creditHours": 2,
       "requirements": []
     }
@@ -160,6 +181,7 @@
       "semester": 4,
       "id": "MNFn122",
       "subjectName": "Materials Technology and Testing",
+      "subjectNameAr": "تكنولوجيا المواد والاختبارات",
       "creditHours": 3,
       "requirements": ["MNFn111", "MNFn112"]
     },
@@ -167,6 +189,7 @@
       "semester": 4,
       "id": "MNFn121",
       "subjectName": "Metal Cutting Processes",
+      "subjectNameAr": "عمليات قطع المعادن",
       "creditHours": 3,
       "requirements": ["MNFn003"]
     },
@@ -174,6 +197,7 @@
       "semester": 4,
       "id": "MNFn115",
       "subjectName": "Mechanics of Machines-2",
+      "subjectNameAr": "ميكانيكا الآلات (2)",
       "creditHours": 2,
       "requirements": ["MNFn113"]
     },
@@ -181,6 +205,7 @@
       "semester": 4,
       "id": "MNFn116",
       "subjectName": "Machine Drawing-2",
+      "subjectNameAr": "رسم ماكينات (2)",
       "creditHours": 3,
       "requirements": ["MNFn114"]
     },
@@ -188,6 +213,7 @@
       "semester": 4,
       "id": "MTHn105",
       "subjectName": "Mathematics-5 (Numerical Analysis)",
+      "subjectNameAr": "رياضيات 5 (التحليل العددي)",
       "creditHours": 3,
       "requirements": ["MTHn103"]
     },
@@ -195,6 +221,7 @@
       "semester": 4,
       "id": "GENn141c",
       "subjectName": "Presentation Skills.",
+      "subjectNameAr": "مهارات العرض",
       "creditHours": 2,
       "requirements": []
     }
@@ -205,6 +232,7 @@
       "type": 1,
       "id": "MNFn160",
       "subjectName": "Summer training for level one",
+      "subjectNameAr": "التدريب الصيفي للمستوى الأول",
       "creditHours": 2,
       "requirements": ["MNFn060"]
     }
@@ -214,6 +242,7 @@
       "semester": 5,
       "id": "MNFn211",
       "subjectName": "Fluid Mechanics",
+      "subjectNameAr": "ميكانيكا الموائع",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -221,6 +250,7 @@
       "semester": 5,
       "id": "MNFn221",
       "subjectName": "Metals Cutting Theory",
+      "subjectNameAr": "نظريات قطع المعادن",
       "creditHours": 3,
       "requirements": ["MNFn121"]
     },
@@ -228,6 +258,7 @@
       "semester": 5,
       "id": "MNFn222",
       "subjectName": "Machine Design-1",
+      "subjectNameAr": "تصميم ماكينات (1)",
       "creditHours": 3,
       "requirements": ["MNFn116"]
     },
@@ -235,6 +266,7 @@
       "semester": 5,
       "id": "ENGn213a",
       "subjectName": "Advanced Computer Systems Implementation",
+      "subjectNameAr": "استخدامات أنظمة الحاسب المتقدمة",
       "creditHours": 3,
       "requirements": ["CMPn010"]
     },
@@ -242,6 +274,7 @@
       "semester": 5,
       "id": "MTHn209",
       "subjectName": "Mathematics 9 (Applications of Advanced Calculus)",
+      "subjectNameAr": "رياضيات 9 (تطبيقات على حساب التفاضل والتكامل المتقدم)",
       "creditHours": 3,
       "requirements": ["MTHn103"]
     }
@@ -251,6 +284,7 @@
       "semester": 6,
       "id": "MNFn214",
       "subjectName": "Thermodynamics",
+      "subjectNameAr": "ديناميكا حرارية",
       "creditHours": 3,
       "requirements": ["PHYn002"]
     },
@@ -258,6 +292,7 @@
       "semester": 6,
       "id": "MNFn223",
       "subjectName": "Foundry Technology",
+      "subjectNameAr": "تكنولوجيا السباكة",
       "creditHours": 3,
       "requirements": ["MNFn112"]
     },
@@ -265,6 +300,7 @@
       "semester": 6,
       "id": "MNFn213",
       "subjectName": "Computer Applications",
+      "subjectNameAr": "تطبيقات الحاسب",
       "creditHours": 2,
       "requirements": ["ENGn213a"]
     },
@@ -272,6 +308,7 @@
       "semester": 6,
       "id": "MNFn224",
       "subjectName": "Machine Design-2",
+      "subjectNameAr": "تصميم ماكينات (2)",
       "creditHours": 3,
       "requirements": ["MNFn222"]
     },
@@ -279,6 +316,7 @@
       "semester": 6,
       "id": "MNFn261",
       "subjectName": "Seminar-1.",
+      "subjectNameAr": "ندوات (1)",
       "creditHours": 1,
       "requirements": ["GENn141c", "GENn142a"],
       "conditions": ["Complete 66 credit hours"]
@@ -287,6 +325,7 @@
       "semester": 6,
       "id": "MTHn107",
       "subjectName": "Mathematics-7 (Introduction to Probability and Statistics)",
+      "subjectNameAr": "رياضيات 7 (مقدمة لنظرية الاحتمالات والإحصاء)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -299,6 +338,7 @@
           "semester": 6,
           "id": "GENn351c",
           "subjectName": "Elective1 Technical English.",
+          "subjectNameAr": "لغة إنجليزية فنية",
           "creditHours": 2,
           "requirements": ["GENn042"],
           "optionalSetId": 1
@@ -307,6 +347,7 @@
           "semester": 6,
           "id": "GENn352",
           "subjectName": "Elective1 Risk Management .",
+          "subjectNameAr": "إدارة المخاطر",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 1
@@ -315,6 +356,7 @@
           "semester": 6,
           "id": "GENn353",
           "subjectName": "Elective1 Industrial Psychology",
+          "subjectNameAr": "علم النفس الصناعي",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -329,6 +371,7 @@
       "type": 1,
       "id": "MNFn260",
       "subjectName": "Industrial Training -1",
+      "subjectNameAr": "تدريب صناعي (1)",
       "creditHours": 3,
       "requirements": ["MNFn160"],
       "conditions": ["66 Credits"]
@@ -339,6 +382,7 @@
       "semester": 7,
       "id": "MNFn225",
       "subjectName": "Engineering Metrology",
+      "subjectNameAr": "القياسات الهندسية للأطوال",
       "creditHours": 2,
       "requirements": ["MNFn121"]
     },
@@ -346,6 +390,7 @@
       "semester": 7,
       "id": "ELCn216",
       "subjectName": "Electro Engineering",
+      "subjectNameAr": "هندسة كهربية",
       "creditHours": 3,
       "requirements": ["PHYn002"]
     },
@@ -353,6 +398,7 @@
       "semester": 7,
       "id": "MNFn311",
       "subjectName": "Mechanical Measurements",
+      "subjectNameAr": "قياسات ميكانيكية",
       "creditHours": 3,
       "requirements": ["MNFn111"]
     },
@@ -360,6 +406,7 @@
       "semester": 7,
       "id": "MNFn321",
       "subjectName": "Joining Processes",
+      "subjectNameAr": "عمليات وصل المعادن",
       "creditHours": 3,
       "requirements": ["MNFn112"]
     },
@@ -367,6 +414,7 @@
       "semester": 7,
       "id": "MNFn322",
       "subjectName": "Computer Numerical Control, CNC Machines",
+      "subjectNameAr": "ماكينات التشغيل بالتحكم العددي والحاسب (CNC)",
       "creditHours": 3,
       "requirements": ["MNFn213", "MNFn121"]
     },
@@ -374,6 +422,7 @@
       "semester": 7,
       "id": "MNFn325",
       "subjectName": "Modern Manufacturing Methods",
+      "subjectNameAr": "طرق التصنيع الحديثة",
       "creditHours": 3,
       "requirements": ["MNFn221"]
     },
@@ -381,6 +430,7 @@
       "semester": 7,
       "id": "MNFn262",
       "subjectName": "Seminar-2.",
+      "subjectNameAr": "ندوات (2)",
       "creditHours": 1,
       "requirements": ["MNFn261"]
     }
@@ -390,6 +440,7 @@
       "semester": 8,
       "id": "MNFn323",
       "subjectName": "Computer Aided Design (CAD)",
+      "subjectNameAr": "التصميم بمساعدة الحاسب",
       "creditHours": 3,
       "requirements": ["MNFn224"]
     },
@@ -397,6 +448,7 @@
       "semester": 8,
       "id": "ELCn217",
       "subjectName": "Electric Machines",
+      "subjectNameAr": "الآلات الكهربية",
       "creditHours": 3,
       "requirements": ["ELCn216"]
     },
@@ -404,6 +456,7 @@
       "semester": 8,
       "id": "MNFn312",
       "subjectName": "Industrial Operation Research",
+      "subjectNameAr": "بحوث عمليات صناعية",
       "creditHours": 3,
       "requirements": []
     },
@@ -411,6 +464,7 @@
       "semester": 8,
       "id": "MNFn313",
       "subjectName": "Automatic Control",
+      "subjectNameAr": "التحكم الآلي",
       "creditHours": 3,
       "requirements": ["MTHn103"]
     },
@@ -418,6 +472,7 @@
       "semester": 8,
       "id": "MNFn361",
       "subjectName": "Project-1",
+      "subjectNameAr": "مشروع (1)",
       "creditHours": 2,
       "requirements": ["MNFn262"]
     }
@@ -428,6 +483,7 @@
       "type": 1,
       "id": "MNFn360",
       "subjectName": "Industrial Training -2",
+      "subjectNameAr": "تدريب صناعي (2)",
       "creditHours": 3,
       "requirements": ["MNFn260"],
       "conditions": ["99 Credits"]
@@ -438,6 +494,7 @@
       "semester": 9,
       "id": "MNFn421",
       "subjectName": "Computer Aided Manufacturing (CAM)",
+      "subjectNameAr": "التصنيع بمساعدة الحاسب",
       "creditHours": 3,
       "requirements": ["MNFn322"]
     },
@@ -445,6 +502,7 @@
       "semester": 9,
       "id": "MNFn422",
       "subjectName": "Hydraulic Power Systems",
+      "subjectNameAr": "منظومات القدرة الهيدروليكية",
       "creditHours": 3,
       "requirements": ["MNFn211"]
     },
@@ -457,6 +515,7 @@
           "semester": 9,
           "id": "MNFn331",
           "subjectName": "Elective3 Heat Transfer",
+          "subjectNameAr": "انتقال الحرارة",
           "creditHours": 2,
           "requirements": ["MNFn214"],
           "optionalSetId": 3
@@ -465,6 +524,7 @@
           "semester": 9,
           "id": "MNFn332",
           "subjectName": "Elective3 Mechanical Vibrations",
+          "subjectNameAr": "الاهتزازات الميكانيكية",
           "creditHours": 2,
           "requirements": ["MNFn115"],
           "optionalSetId": 3
@@ -473,6 +533,7 @@
           "semester": 9,
           "id": "MNFn333",
           "subjectName": "Elective3 Production and Operations Management",
+          "subjectNameAr": "إدارة الإنتاج والعمليات",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 3
@@ -483,6 +544,7 @@
       "semester": 9,
       "id": "GENn341m",
       "subjectName": "Project Management.",
+      "subjectNameAr": "إدارة المشروعات",
       "creditHours": 2,
       "requirements": []
     },
@@ -490,6 +552,7 @@
       "semester": 9,
       "id": "ENGn311m",
       "subjectName": "Engineering Economy",
+      "subjectNameAr": "الاقتصاد الهندسي",
       "creditHours": 2,
       "requirements": []
     },
@@ -502,6 +565,7 @@
           "semester": 9,
           "id": "GENn451a",
           "subjectName": "Elective2 Environmental Effects of Electromagnetic Waves.",
+          "subjectNameAr": "التأثيرات البيئية للموجات الكهرومغناطيسية",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -511,6 +575,7 @@
           "semester": 9,
           "id": "GENn452m",
           "subjectName": "Elective2 Civilization and heritage",
+          "subjectNameAr": "الحضارة والتراث",
           "creditHours": 2,
           "note": "letter made up so it isn't confused with architecture's GENn452a, may change later",
           "requirements": [],
@@ -520,6 +585,7 @@
           "semester": 9,
           "id": "GENn453m",
           "subjectName": "Elective2 Marketing",
+          "subjectNameAr": "التسويق",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 2
@@ -530,6 +596,7 @@
       "semester": 9,
       "id": "MNFn461",
       "subjectName": "Project-2a",
+      "subjectNameAr": "مشروع (2 أ)",
       "creditHours": 2,
       "requirements": ["MNFn361"],
       "conditions": ["GPA > 2: 120 Credits/ 123 Credits", "GPA < 2: 128 Credits/ 131 Credits"]
@@ -540,6 +607,7 @@
       "semester": 10,
       "id": "MNFn423",
       "subjectName": "Production Aids Design",
+      "subjectNameAr": "تصميم مساعدات الإنتاج",
       "creditHours": 2,
       "requirements": ["MNFn221"]
     },
@@ -547,6 +615,7 @@
       "semester": 10,
       "id": "MNFn324",
       "subjectName": "Advanced Materials and Composite",
+      "subjectNameAr": "المواد المتقدمة والمركبة",
       "creditHours": 3,
       "requirements": ["MNFn122"]
     },
@@ -559,6 +628,7 @@
           "semester": 10,
           "id": "MNFn434",
           "subjectName": "Elective4 Automation in Production & CIM",
+          "subjectNameAr": "الآلية في الإنتاج وتكامل التصنيع مع الحاسب",
           "creditHours": 3,
           "requirements": ["MNFn421"],
           "optionalSetId": 4
@@ -567,6 +637,7 @@
           "semester": 10,
           "id": "MNFn438",
           "subjectName": "Elective4 Advanced casting techniques",
+          "subjectNameAr": "التقنيات المتقدمة للسباكة",
           "creditHours": 3,
           "requirements": ["MNFn223"],
           "optionalSetId": 4
@@ -575,6 +646,7 @@
           "semester": 10,
           "id": "MNFn437",
           "subjectName": "Elective4 Electro- Hyd. and Pneumatic Systems",
+          "subjectNameAr": "النظم الكهروهيدروليكية والنيوماتية",
           "creditHours": 3,
           "requirements": ["MNFn313", "MNFn422"],
           "optionalSetId": 4
@@ -590,6 +662,7 @@
           "semester": 10,
           "id": "MNFn430",
           "subjectName": "Elective5 Advanced Forming Techniques",
+          "subjectNameAr": "تقنيات التشكيل المتقدمة",
           "creditHours": 3,
           "requirements": ["MNFn122"],
           "optionalSetId": 5
@@ -598,6 +671,7 @@
           "semester": 10,
           "id": "MNFn431",
           "subjectName": "Elective5 Modeling and Simulation",
+          "subjectNameAr": "النمذجة والمحاكاة",
           "creditHours": 3,
           "requirements": ["MNFn213"],
           "optionalSetId": 5
@@ -606,6 +680,7 @@
           "semester": 10,
           "id": "MNFn435",
           "subjectName": "Elective5 Advanced Facility Planning",
+          "subjectNameAr": "تخطيط المرافق المتقدم",
           "creditHours": 3,
           "requirements": ["MNFn312"],
           "optionalSetId": 5
@@ -614,6 +689,7 @@
           "semester": 10,
           "id": "MNFn411",
           "subjectName": "Elective 5: Quality Control and Quality Management",
+          "subjectNameAr": "رقابة وإدارة الجودة",
           "creditHours": 3,
           "requirements": ["MTHn107"],
           "optionalSetId": 5
@@ -629,6 +705,7 @@
           "semester": 10,
           "id": "MNFn424",
           "subjectName": "Elective 6: Industrial Thermal Systems",
+          "subjectNameAr": "الأنظمة الحرارية الصناعية",
           "creditHours": 3,
           "requirements": ["MNFn214"],
           "optionalSetId": 6
@@ -637,6 +714,7 @@
           "semester": 10,
           "id": "MNFn432",
           "subjectName": "Elective 6: Failure Analysis & Fracture",
+          "subjectNameAr": "تحليل الانهيارات والكسور",
           "creditHours": 3,
           "requirements": ["MNFn111"],
           "optionalSetId": 6
@@ -645,6 +723,7 @@
           "semester": 10,
           "id": "MNFn436",
           "subjectName": "Elective 6: Industrial Robotics",
+          "subjectNameAr": "روبوتات صناعية",
           "creditHours": 3,
           "requirements": ["MNFn115", "MNFn313"],
           "optionalSetId": 6
@@ -655,6 +734,7 @@
       "semester": 10,
       "id": "ENGn312m",
       "subjectName": "Engineering Laws and Professional Ethics",
+      "subjectNameAr": "القوانين الهندسية وأخلاقيات المهنة",
       "creditHours": 2,
       "requirements": []
     },
@@ -662,6 +742,7 @@
       "semester": 10,
       "id": "MNFn462",
       "subjectName": "Project-2b",
+      "subjectNameAr": "مشروع (2 ب)",
       "creditHours": 2,
       "requirements": ["MNFn461"]
     }

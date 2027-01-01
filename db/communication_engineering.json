@@ -4,6 +4,7 @@
       "semester": 1,
       "id": "CHEn001",
       "subjectName": "Chemistry",
+      "subjectNameAr": "الكيمياء",
       "creditHours": 3,
       "requirements": []
     },
@@ -11,6 +12,7 @@
       "semester": 1,
       "id": "MNFn003",
       "subjectName": "Principles of Production Engineering",
+      "subjectNameAr": "مبادئ هندسة الإنتاج",
       "creditHours": 3,
       "requirements": []
     },
@@ -18,6 +20,7 @@
       "semester": 1,
       "id": "GENn042",
       "subjectName": "English Language",
+      "subjectNameAr": "لغة إنجليزية",
       "creditHours": 2,
       "requirements": []
     },
@@ -25,6 +28,7 @@
       "semester": 1,
       "id": "MNFn001",
       "subjectName": "Engineering Graphics-1",
+      "subjectNameAr": "رسم هندسي 1 (تخطيطات هندسية 1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -32,6 +36,7 @@
       "semester": 1,
       "id": "MECn001",
       "subjectName": "Mechanics-1",
+      "subjectNameAr": "ميكانيكا (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -39,6 +44,7 @@
       "semester": 1,
       "id": "MTHn001",
       "subjectName": "Mathematics-1 (Algebra and Calculus)",
+      "subjectNameAr": "رياضيات 1 (الجبر وعلم التفاضل)",
       "creditHours": 3,
       "requirements": []
     },
@@ -46,6 +52,7 @@
       "semester": 1,
       "id": "PHYn001",
       "subjectName": "Physics-1",
+      "subjectNameAr": "فيزياء (1)",
       "creditHours": 3,
       "requirements": []
     }
@@ -55,6 +62,7 @@
       "semester": 2,
       "id": "CMPn010",
       "subjectName": "Program Design and Computer Languages",
+      "subjectNameAr": "تصميم البرامج ولغات الحاسب",
       "creditHours": 4,
       "requirements": []
     },
@@ -62,6 +70,7 @@
       "semester": 2,
       "id": "GENn041",
       "subjectName": "Contemporary Social Issues",
+      "subjectNameAr": "قضايا اجتماعية معاصرة",
       "creditHours": 2,
       "requirements": []
     },
@@ -69,6 +78,7 @@
       "semester": 2,
       "id": "GENn043",
       "subjectName": "History of Engineering and Technology",
+      "subjectNameAr": "تاريخ الهندسة والتكنولوجيا",
       "creditHours": 2,
       "requirements": []
     },
@@ -76,6 +86,7 @@
       "semester": 2,
       "id": "MNFn002",
       "subjectName": "Engineering Graphics-2",
+      "subjectNameAr": "رسم هندسي 2 (تخطيطات هندسية 2)",
       "creditHours": 2,
       "requirements": ["MNFn001"]
     },
@@ -83,6 +94,7 @@
       "semester": 2,
       "id": "MECn002",
       "subjectName": "Mechanics-2",
+      "subjectNameAr": "ميكانيكا (2)",
       "creditHours": 2,
       "requirements": ["MECn001"]
     },
@@ -90,6 +102,7 @@
       "semester": 2,
       "id": "MTHn002",
       "subjectName": "Mathematics-2",
+      "subjectNameAr": "رياضيات 2 (التكامل والهندسة التحليلية)",
       "creditHours": 3,
       "requirements": ["MTHn001"]
     },
@@ -97,6 +110,7 @@
       "semester": 2,
       "id": "PHYn002",
       "subjectName": "Physics-2",
+      "subjectNameAr": "فيزياء (2)",
       "creditHours": 3,
       "requirements": ["PHYn001"]
     }
@@ -107,6 +121,7 @@
       "type": 1,
       "id": "ELCn060",
       "subjectName": "Summer Training for level zero",
+      "subjectNameAr": "التدريب الصيفي للمستوى صفر",
       "creditHours": 0,
       "requirements": []
     }
@@ -116,6 +131,7 @@
       "semester": 3,
       "id": "ELCn111",
       "subjectName": "Electrical Circuit Analysis-1",
+      "subjectNameAr": "تحليل دوائر كهربية (1)",
       "creditHours": 3,
       "requirements": ["ELCn060", "MTHn002"]
     },
@@ -123,6 +139,7 @@
       "semester": 3,
       "id": "MTHn103",
       "subjectName": "Mathematics-3 (Differential Equations and Transforms)",
+      "subjectNameAr": "رياضيات 3 (المعادلات التفاضلية والتحويلات)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -130,6 +147,7 @@
       "semester": 3,
       "id": "ELCn114",
       "subjectName": "Modern Theory of Solids",
+      "subjectNameAr": "النظرية الحديثة للجوامد",
       "creditHours": 2,
       "requirements": ["PHYn002"]
     },
@@ -137,6 +155,7 @@
       "semester": 3,
       "id": "CMPn111",
       "subjectName": "Logic Circuits Design-1",
+      "subjectNameAr": "تصميم دوائر منطقية (1)",
       "creditHours": 4,
       "requirements": ["MTHn001"]
     },
@@ -144,6 +163,7 @@
       "semester": 3,
       "id": "GENn141a",
       "subjectName": "Presentation Skills",
+      "subjectNameAr": "مهارات العرض",
       "creditHours": 2,
       "requirements": []
     },
@@ -156,6 +176,7 @@
           "semester": 3,
           "id": "GENn351b",
           "subjectName": "Technical English",
+          "subjectNameAr": "لغة إنجليزية فنية",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 123
@@ -164,6 +185,7 @@
           "semester": 3,
           "id": "GENn352",
           "subjectName": "Risk Management",
+          "subjectNameAr": "إدارة المخاطر",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 123
@@ -172,6 +194,7 @@
           "semester": 3,
           "id": "GENn353",
           "subjectName": "Industrial Psychology",
+          "subjectNameAr": "علم النفس الصناعي",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -185,6 +208,7 @@
       "semester": 4,
       "id": "ELCn112",
       "subjectName": "Electrical Circuit Analysis-2",
+      "subjectNameAr": "تحليل دوائر كهربية (2)",
       "creditHours": 3,
       "requirements": ["ELCn111"]
     },
@@ -192,6 +216,7 @@
       "semester": 4,
       "id": "ELCn113",
       "subjectName": "Electrical Measurements",
+      "subjectNameAr": "قياسات كهربية",
       "creditHours": 3,
       "requirements": ["ELCn111"]
     },
@@ -199,6 +224,7 @@
       "semester": 4,
       "id": "CMPn110",
       "subjectName": "Data Structures and Algorithms",
+      "subjectNameAr": "هياكل البيانات والخوارزميات",
       "creditHours": 3,
       "requirements": ["CMPn010"]
     },
@@ -206,6 +232,7 @@
       "semester": 4,
       "id": "ELCn211",
       "subjectName": "Signal Analysis",
+      "subjectNameAr": "تحليل الإشارات",
       "creditHours": 3,
       "requirements": ["MTHn103"]
     },
@@ -213,6 +240,7 @@
       "semester": 4,
       "id": "ELCn115",
       "subjectName": "Semiconductors for Microelectronics",
+      "subjectNameAr": "تطبيقات أشباه الموصلات في الإلكترونيات الدقيقة",
       "creditHours": 2,
       "requirements": ["ELCn114"]
     },
@@ -220,6 +248,7 @@
       "semester": 4,
       "id": "MTHn104",
       "subjectName": "Mathematics-4 (Advanced Calculus)",
+      "subjectNameAr": "رياضيات 4 (حساب التفاضل والتكامل المتقدم)",
       "creditHours": 3,
       "requirements": ["MTHn001"]
     }
@@ -230,6 +259,7 @@
       "type": 1,
       "id": "ELCn160",
       "subjectName": "Summer Training for level one",
+      "subjectNameAr": "التدريب الصيفي للمستوى الأول",
       "creditHours": 0,
       "requirements": ["ELCn060"]
     }
@@ -239,6 +269,7 @@
       "semester": 5,
       "id": "ELCn210",
       "subjectName": "Control-1 (Principles of Automatic Control)",
+      "subjectNameAr": "التحكم الآلي 1 (مبادئ التحكم الآلي)",
       "creditHours": 3,
       "requirements": ["MTHn103"]
     },
@@ -246,6 +277,7 @@
       "semester": 5,
       "id": "ELCn212",
       "subjectName": "Microelectronic Circuits-1",
+      "subjectNameAr": "دوائر إلكترونيات دقيقة (1)",
       "creditHours": 3,
       "requirements": ["ELCn115", "ELCn160"]
     },
@@ -253,6 +285,7 @@
       "semester": 5,
       "id": "ELCn214",
       "subjectName": "Electronic Measurements",
+      "subjectNameAr": "قياسات إلكترونية",
       "creditHours": 3,
       "requirements": ["ELCn113"]
     },
@@ -260,6 +293,7 @@
       "semester": 5,
       "id": "CMPn210",
       "subjectName": "Engineering Computer Applications",
+      "subjectNameAr": "تطبيقات هندسية للحاسب",
       "creditHours": 3,
       "requirements": ["CMPn010"]
     },
@@ -267,6 +301,7 @@
       "semester": 5,
       "id": "MTHn107",
       "subjectName": "Mathematics-7 (Introduction to Probability and Statistics)",
+      "subjectNameAr": "رياضيات 7 (مقدمة لنظرية الاحتمالات والإحصاء)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -274,6 +309,7 @@
       "semester": 5,
       "id": "GENn341a",
       "subjectName": "Project Management",
+      "subjectNameAr": "إدارة المشروعات",
       "creditHours": 2,
       "requirements": []
     }
@@ -283,6 +319,7 @@
       "semester": 6,
       "id": "ELCn218",
       "subjectName": "Electrical Power Engineering",
+      "subjectNameAr": "هندسة القوى الكهربية",
       "creditHours": 3,
       "requirements": ["ELCn112"]
     },
@@ -290,6 +327,7 @@
       "semester": 6,
       "id": "ELCn215",
       "subjectName": "Communications-1",
+      "subjectNameAr": "اتصالات (1)",
       "creditHours": 3,
       "requirements": ["ELCn211"]
     },
@@ -297,6 +335,7 @@
       "semester": 6,
       "id": "ELCn213",
       "subjectName": "Microelectronic Circuit-2",
+      "subjectNameAr": "دوائر إلكترونيات دقيقة (2)",
       "creditHours": 3,
       "requirements": ["ELCn212"]
     },
@@ -304,6 +343,7 @@
       "semester": 6,
       "id": "MTHn208",
       "subjectName": "Mathematics-8 (Complex Analysis and Partial Differential Equations)",
+      "subjectNameAr": "رياضيات 8 (تحليل الدوال المركبة والمعادلات التفاضلية الجزئية)",
       "creditHours": 2,
       "requirements": ["MTHn002"]
     },
@@ -311,6 +351,7 @@
       "semester": 6,
       "id": "ELCn261",
       "subjectName": "Seminar",
+      "subjectNameAr": "ندوة",
       "creditHours": 1,
       "requirements": [],
       "conditions": ["66 Credits"]
@@ -319,6 +360,7 @@
       "semester": 6,
       "id": "ENGn213c",
       "subjectName": "Advanced Computer Systems Implementation",
+      "subjectNameAr": "استخدامات أنظمة الحاسب المتقدمة",
       "creditHours": 3,
       "requirements": ["CMPn010"]
     },
@@ -326,6 +368,7 @@
       "semester": 6,
       "id": "GENn142a",
       "subjectName": "Technical Report Writing",
+      "subjectNameAr": "كتابة تقارير فنية",
       "creditHours": 2,
       "requirements": []
     }
@@ -336,6 +379,7 @@
       "type": 1,
       "id": "ELCn260",
       "subjectName": "Industrial Training -1",
+      "subjectNameAr": "تدريب صناعي (1)",
       "creditHours": 0,
       "requirements": ["ELCn160"]
     }
@@ -345,6 +389,7 @@
       "semester": 7,
       "id": "ELCn321",
       "subjectName": "Communications-2.",
+      "subjectNameAr": "اتصالات (2)",
       "creditHours": 4,
       "requirements": ["ELCn215"]
     },
@@ -352,6 +397,7 @@
       "semester": 7,
       "id": "ELCn323",
       "subjectName": "Electromagnetic Field Theory",
+      "subjectNameAr": "نظرية المجالات الكهرومغناطيسية",
       "creditHours": 3,
       "requirements": ["PHYn002"]
     },
@@ -359,6 +405,7 @@
       "semester": 7,
       "id": "ELCn361",
       "subjectName": "Project-1",
+      "subjectNameAr": "المشروع (1)",
       "creditHours": 2,
       "requirements": ["ELCn213"],
       "conditions": ["101 Credits"]
@@ -367,6 +414,7 @@
       "semester": 7,
       "id": "CMPn310",
       "subjectName": "Microprocessor Based Systems.",
+      "subjectNameAr": "الأنظمة المعتمدة على المعالجات الميكروئية",
       "creditHours": 3,
       "requirements": ["CMPn111"]
     },
@@ -374,6 +422,7 @@
       "semester": 7,
       "id": "ENGn312e",
       "subjectName": "Engineering Laws and Professional Ethics",
+      "subjectNameAr": "القوانين الهندسية وأخلاقيات المهنة",
       "creditHours": 2,
       "requirements": []
     },
@@ -381,6 +430,7 @@
       "semester": 7,
       "id": "ENGn311",
       "subjectName": "Engineering Economy",
+      "subjectNameAr": "الاقتصاد الهندسي",
       "creditHours": 2,
       "requirements": []
     }
@@ -390,6 +440,7 @@
       "semester": 8,
       "id": "ELCn320",
       "subjectName": "Control-2 (Digital and PLC Control)",
+      "subjectNameAr": "التحكم الآلي 2 (التحكم الرقمي والتحكم المنطقي المبرمج)",
       "creditHours": 4,
       "requirements": ["ELCn210"]
     },
@@ -397,6 +448,7 @@
       "semester": 8,
       "id": "ELCn324",
       "subjectName": "Microwave Engineering.",
+      "subjectNameAr": "هندسة الموجات المتناهية الصغر",
       "creditHours": 4,
       "requirements": ["ELCn323"]
     },
@@ -409,6 +461,7 @@
           "semester": 8,
           "id": "ELCn331",
           "subjectName": "Very Large Scale Integrated Systems",
+          "subjectNameAr": "نظم الدوائر المتكاملة واسعة النطاق جدًا",
           "creditHours": 3,
           "requirements": ["ELCn213"],
           "optionalSetId": 124
@@ -417,6 +470,7 @@
           "semester": 8,
           "id": "ELCn332",
           "subjectName": "VHDL",
+          "subjectNameAr": "اللغة الوصفية لمكونات الدوائر الإلكترونية",
           "creditHours": 3,
           "requirements": ["ELCn213"],
           "optionalSetId": 124
@@ -432,6 +486,7 @@
           "semester": 8,
           "id": "ELCn333",
           "subjectName": "Radar Systems and Remote Sensing",
+          "subjectNameAr": "نظم الرادار والاستشعار عن بعد",
           "creditHours": 3,
           "requirements": ["ELCn211"],
           "optionalSetId": 125
@@ -440,6 +495,7 @@
           "semester": 8,
           "id": "ELCn334",
           "subjectName": "Advanced Topics in Communications",
+          "subjectNameAr": "موضوعات متقدمة في الاتصالات",
           "creditHours": 3,
           "requirements": ["ELCn321"],
           "optionalSetId": 125
@@ -448,6 +504,7 @@
           "semester": 8,
           "id": "CMPn321",
           "subjectName": "Computer Architecture",
+          "subjectNameAr": "عمارة الحاسب",
           "creditHours": 3,
           "requirements": ["CMPn111"],
           "optionalSetId": 125
@@ -463,6 +520,7 @@
           "semester": 8,
           "id": "GENn451e",
           "subjectName": "Environmental Effects of Electromagnetic Waves",
+          "subjectNameAr": "التأثيرات البيئية للموجات الكهرومغناطيسية",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 126
@@ -471,6 +529,7 @@
           "semester": 8,
           "id": "GENn452e",
           "subjectName": "Civilization and heritage",
+          "subjectNameAr": "الحضارة والتراث",
           "creditHours": 2,
           "note": "letter made up so it isn't confused with architecture's GENn452a, may change later",
           "requirements": [],
@@ -480,6 +539,7 @@
           "semester": 8,
           "id": "GENn453e",
           "subjectName": "Marketing",
+          "subjectNameAr": "التسويق",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -494,6 +554,7 @@
       "type": 1,
       "id": "ELCn360",
       "subjectName": "Industrial Training -2",
+      "subjectNameAr": "تدريب صناعي (2)",
       "creditHours": 0,
       "requirements": ["ELCn260"],
       "conditions": ["99 Credits"]
@@ -504,6 +565,7 @@
       "semester": 9,
       "id": "ELCn425",
       "subjectName": "Digital Signal Processing",
+      "subjectNameAr": "المعالجة الرقمية للإشارات",
       "creditHours": 3,
       "requirements": ["MTHn103", "CMPn111"]
     },
@@ -511,6 +573,7 @@
       "semester": 9,
       "id": "ELCn422",
       "subjectName": "Communications-3 (Inf. Theory and Coding)",
+      "subjectNameAr": "اتصالات 3 (نظرية المعلومات ونظم التكويد)",
       "creditHours": 4,
       "requirements": ["MTHn107"]
     },
@@ -518,6 +581,7 @@
       "semester": 9,
       "id": "ELCn424",
       "subjectName": "Radio and Television Engineering Systems.",
+      "subjectNameAr": "نظم الراديو والتلفزيون",
       "creditHours": 4,
       "requirements": ["ELCn211"]
     },
@@ -530,6 +594,7 @@
           "semester": 9,
           "id": "ELCn431",
           "subjectName": "Optical Fiber Communications",
+          "subjectNameAr": "الاتصالات بواسطة الألياف الضوئية",
           "creditHours": 3,
           "requirements": ["ELCn324"],
           "optionalSetId": 127
@@ -538,6 +603,7 @@
           "semester": 9,
           "id": "ELCn432",
           "subjectName": "Microwave Circuits and Devices",
+          "subjectNameAr": "دوائر ونبائط الموجات المتناهية الصغر",
           "creditHours": 3,
           "requirements": ["ELCn324"],
           "optionalSetId": 127
@@ -548,6 +614,7 @@
       "semester": 9,
       "id": "ELCn460",
       "subjectName": "Project-2 a",
+      "subjectNameAr": "المشروع (2 أ)",
       "creditHours": 2,
       "requirements": ["ELCn361", "ELCn360"],
       "conditions": ["GPA > 2: 120 Credits/ 123 Credits", "GPA < 2: 128 Credits/ 131 Credits"]
@@ -558,6 +625,7 @@
       "semester": 10,
       "id": "ELCn421",
       "subjectName": "Antennas and Wave Propagation.",
+      "subjectNameAr": "الهوائيات وانتشار الموجات",
       "creditHours": 4,
       "requirements": ["ELCn323"]
     },
@@ -565,6 +633,7 @@
       "semester": 10,
       "id": "ELCn423",
       "subjectName": "Communications-4 (Advanced Communications Systems)",
+      "subjectNameAr": "اتصالات 4 (نظم اتصالات متقدمة)",
       "creditHours": 4,
       "requirements": ["ELCn321"]
     },
@@ -577,6 +646,7 @@
           "semester": 10,
           "id": "ELCn433",
           "subjectName": "Communication Networks",
+          "subjectNameAr": "شبكات الاتصالات",
           "creditHours": 3,
           "requirements": ["ELCn321"],
           "optionalSetId": 128
@@ -585,6 +655,7 @@
           "semester": 10,
           "id": "ELCn434",
           "subjectName": "Mobile Communications",
+          "subjectNameAr": "الاتصالات المتنقلة",
           "creditHours": 3,
           "requirements": ["ELCn321"],
           "optionalSetId": 128
@@ -593,6 +664,7 @@
           "semester": 10,
           "id": "ELCn437",
           "subjectName": "Satellite Communications",
+          "subjectNameAr": "اتصالات الأقمار الصناعية",
           "creditHours": 3,
           "requirements": [],
           "optionalSetId": 128
@@ -603,6 +675,7 @@
       "semester": 10,
       "id": "ELCn461",
       "subjectName": "Project-2 b(Second Stage)",
+      "subjectNameAr": "المشروع (2 ب)",
       "creditHours": 3,
       "requirements": ["ELCn460"]
     }
