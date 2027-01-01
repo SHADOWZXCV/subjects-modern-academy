@@ -255,7 +255,7 @@
     {
       "semester": 5,
       "id": "MNFn211",
-      "subjectName": "Fluid mechanics",
+      "subjectName": "Fluid Mechanics",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -285,7 +285,7 @@
     {
       "semester": 6,
       "id": "MTHn107",
-      "subjectName": "Mathematics 7",
+      "subjectName": "Mathematics-7 (Introduction to Probability and Statistics)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },

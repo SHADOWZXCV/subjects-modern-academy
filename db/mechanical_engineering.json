@@ -143,7 +143,7 @@
     {
       "semester": 3,
       "id": "MTHn103",
-      "subjectName": "Mathematics -3(Differential Equations and Transforms).",
+      "subjectName": "Mathematics-3 (Differential Equations and Transforms)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -187,7 +187,7 @@
     {
       "semester": 4,
       "id": "MTHn105",
-      "subjectName": "Math-5 (Numerical Analysis)",
+      "subjectName": "Mathematics-5 (Numerical Analysis)",
       "creditHours": 3,
       "requirements": ["MTHn103"]
     },
@@ -227,7 +227,7 @@
     {
       "semester": 5,
       "id": "MNFn222",
-      "subjectName": "MachineDesign-1",
+      "subjectName": "Machine Design-1",
       "creditHours": 3,
       "requirements": ["MNFn116"]
     },
@@ -286,7 +286,7 @@
     {
       "semester": 6,
       "id": "MTHn107",
-      "subjectName": "Mathematics -7 (Introduction to Prob. &Statistics)",
+      "subjectName": "Mathematics-7 (Introduction to Probability and Statistics)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -501,7 +501,7 @@
         {
           "semester": 9,
           "id": "GENn451a",
-          "subjectName": "Elective2 Environmentsl Effects of Electromagnetic Waves.",
+          "subjectName": "Elective2 Environmental Effects of Electromagnetic Waves.",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -605,7 +605,7 @@
         {
           "semester": 10,
           "id": "MNFn435",
-          "subjectName": "Elective5Advanced Facility Planning",
+          "subjectName": "Elective5 Advanced Facility Planning",
           "creditHours": 3,
           "requirements": ["MNFn312"],
           "optionalSetId": 5
@@ -628,7 +628,7 @@
         {
           "semester": 10,
           "id": "MNFn424",
-          "subjectName": "Elective 6: Idustrial Thermal Systems",
+          "subjectName": "Elective 6: Industrial Thermal Systems",
           "creditHours": 3,
           "requirements": ["MNFn214"],
           "optionalSetId": 6

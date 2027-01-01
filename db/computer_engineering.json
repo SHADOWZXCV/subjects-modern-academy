@@ -122,7 +122,7 @@
     {
       "semester": 3,
       "id": "MTHn103",
-      "subjectName": "Mathematics-3 (Differential Equations and Transforms) ",
+      "subjectName": "Mathematics-3 (Differential Equations and Transforms)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -296,7 +296,7 @@
     {
       "semester": 6,
       "id": "MTHn208",
-      "subjectName": "Mathematics-8 (Complex Analysis and P. D, E)",
+      "subjectName": "Mathematics-8 (Complex Analysis and Partial Differential Equations)",
       "creditHours": 2,
       "requirements": ["MTHn002"]
     },
@@ -467,7 +467,7 @@
     {
       "semester": 8,
       "id": 125,
-      "optionalSet": ["CMPn331", "CMPn336", "CMPn434"],
+      "optionalSet": ["CMPn331", "CMPn336", "CMPn432"],
       "list": [
         {
           "semester": 8,
