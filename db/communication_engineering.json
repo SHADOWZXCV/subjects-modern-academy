@@ -121,7 +121,7 @@
       "type": 1,
       "id": "ELCn060",
       "subjectName": "Summer Training for level zero",
-      "subjectNameAr": "التدريب الصيفي للمستوى صفر",
+      "subjectNameAr": "التدريب الصيفي للمستوى صفر (الحاسب والاتصالات)",
       "creditHours": 0,
       "requirements": []
     }
@@ -259,7 +259,7 @@
       "type": 1,
       "id": "ELCn160",
       "subjectName": "Summer Training for level one",
-      "subjectNameAr": "التدريب الصيفي للمستوى الأول",
+      "subjectNameAr": "التدريب الصيفي للمستوى الأول (الاتصالات)",
       "creditHours": 0,
       "requirements": ["ELCn060"]
     }
