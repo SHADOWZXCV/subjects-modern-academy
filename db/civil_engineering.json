@@ -4,6 +4,7 @@
       "semester": 1,
       "id": "CHEn001",
       "subjectName": "Chemistry",
+      "subjectNameAr": "الكيمياء",
       "creditHours": 3,
       "requirements": []
     },
@@ -11,6 +12,7 @@
       "semester": 1,
       "id": "MNFn003",
       "subjectName": "Principles of Production Engineering",
+      "subjectNameAr": "مبادئ هندسة الإنتاج",
       "creditHours": 3,
       "requirements": []
     },
@@ -18,6 +20,7 @@
       "semester": 1,
       "id": "GENn042",
       "subjectName": "English Language",
+      "subjectNameAr": "لغة إنجليزية",
       "creditHours": 2,
       "requirements": []
     },
@@ -25,6 +28,7 @@
       "semester": 1,
       "id": "MNFn001",
       "subjectName": "Engineering Graphics-1",
+      "subjectNameAr": "رسم هندسي 1 (تخطيطات هندسية 1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -32,6 +36,7 @@
       "semester": 1,
       "id": "MECn001",
       "subjectName": "Mechanics-1",
+      "subjectNameAr": "ميكانيكا (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -39,6 +44,7 @@
       "semester": 1,
       "id": "MTHn001",
       "subjectName": "Mathematics-1 (Algebra and Calculus)",
+      "subjectNameAr": "رياضيات 1 (الجبر وعلم التفاضل)",
       "creditHours": 3,
       "requirements": []
     },
@@ -46,6 +52,7 @@
       "semester": 1,
       "id": "PHYn001",
       "subjectName": "Physics-1",
+      "subjectNameAr": "فيزياء (1)",
       "creditHours": 3,
       "requirements": []
     }
@@ -55,6 +62,7 @@
       "semester": 2,
       "id": "CMPn010",
       "subjectName": "Program Design and Computer Languages",
+      "subjectNameAr": "تصميم البرامج ولغات الحاسب",
       "creditHours": 4,
       "requirements": []
     },
@@ -62,6 +70,7 @@
       "semester": 2,
       "id": "GENn041",
       "subjectName": "Contemporary Social Issues",
+      "subjectNameAr": "قضايا اجتماعية معاصرة",
       "creditHours": 2,
       "requirements": []
     },
@@ -69,6 +78,7 @@
       "semester": 2,
       "id": "GENn043",
       "subjectName": "History of Engineering and Technology",
+      "subjectNameAr": "تاريخ الهندسة والتكنولوجيا",
       "creditHours": 2,
       "requirements": []
     },
@@ -76,6 +86,7 @@
       "semester": 2,
       "id": "MNFn002",
       "subjectName": "Engineering Graphics-2",
+      "subjectNameAr": "رسم هندسي 2 (تخطيطات هندسية 2)",
       "creditHours": 2,
       "requirements": ["MNFn001"]
     },
@@ -83,6 +94,7 @@
       "semester": 2,
       "id": "MECn002",
       "subjectName": "Mechanics-2",
+      "subjectNameAr": "ميكانيكا (2)",
       "creditHours": 2,
       "requirements": ["MECn001"]
     },
@@ -90,6 +102,7 @@
       "semester": 2,
       "id": "MTHn002",
       "subjectName": "Mathematics-2",
+      "subjectNameAr": "رياضيات 2 (التكامل والهندسة التحليلية)",
       "creditHours": 3,
       "requirements": ["MTHn001"]
     },
@@ -97,6 +110,7 @@
       "semester": 2,
       "id": "PHYn002",
       "subjectName": "Physics-2",
+      "subjectNameAr": "فيزياء (2)",
       "creditHours": 3,
       "requirements": ["PHYn001"]
     }
@@ -107,6 +121,7 @@
       "type": 1,
       "id": "CIVn060",
       "subjectName": "Summer Training for level zero",
+      "subjectNameAr": "التدريب الصيفي للمستوى صفر",
       "creditHours": 0,
       "requirements": []
     }
@@ -116,6 +131,7 @@
       "semester": 3,
       "id": "CISn111",
       "subjectName": "Structural Analysis (1)",
+      "subjectNameAr": "التحليل الإنشائي (1)",
       "creditHours": 3,
       "requirements": []
     },
@@ -123,6 +139,7 @@
       "semester": 3,
       "id": "CISn113",
       "subjectName": "Properties of material (1)",
+      "subjectNameAr": "خواص المواد (1)",
       "creditHours": 3,
       "requirements": ["MECn002", "PHYn002"]
     },
@@ -130,6 +147,7 @@
       "semester": 3,
       "id": "CIPn111",
       "subjectName": "Surveying (1)",
+      "subjectNameAr": "المساحة (1)",
       "creditHours": 3,
       "requirements": []
     },
@@ -137,6 +155,7 @@
       "semester": 3,
       "id": "GENn142b",
       "subjectName": "Technical Report Writing",
+      "subjectNameAr": "كتابة تقارير فنية",
       "creditHours": 2,
       "requirements": []
     },
@@ -144,6 +163,7 @@
       "semester": 3,
       "id": "CIVn101",
       "subjectName": "Building Construction",
+      "subjectNameAr": "إنشاء مباني",
       "creditHours": 2,
       "requirements": ["CIVn060"]
     },
@@ -151,6 +171,7 @@
       "semester": 3,
       "id": "CIVn111",
       "subjectName": "Civil Engineering Drawing",
+      "subjectNameAr": "الرسم الهندسي المدني",
       "creditHours": 2,
       "requirements": ["MNFn002"]
     },
@@ -158,6 +179,7 @@
       "semester": 3,
       "id": "GENn141",
       "subjectName": "Presentation Skills",
+      "subjectNameAr": "مهارات العرض",
       "creditHours": 2,
       "requirements": []
     }
@@ -167,6 +189,7 @@
       "semester": 4,
       "id": "CISn112",
       "subjectName": "Structural Analysis (2)",
+      "subjectNameAr": "التحليل الإنشائي (2)",
       "creditHours": 3,
       "requirements": ["CISn111"]
     },
@@ -174,6 +197,7 @@
       "semester": 4,
       "id": "CISn114",
       "subjectName": "Properties of material (2)",
+      "subjectNameAr": "خواص المواد (2)",
       "creditHours": 3,
       "requirements": ["CISn113"]
     },
@@ -181,6 +205,7 @@
       "semester": 4,
       "id": "CIPn112",
       "subjectName": "Surveying (2)",
+      "subjectNameAr": "المساحة (2)",
       "creditHours": 2,
       "requirements": ["CIPn111"]
     },
@@ -188,6 +213,7 @@
       "semester": 4,
       "id": "GENn341b",
       "subjectName": "Project Management",
+      "subjectNameAr": "إدارة المشروعات",
       "creditHours": 2,
       "requirements": []
     },
@@ -195,6 +221,7 @@
       "semester": 4,
       "id": "ENGn312b",
       "subjectName": "Engineering Laws and Professional ethics",
+      "subjectNameAr": "القوانين الهندسية وأخلاقيات المهنة",
       "creditHours": 2,
       "requirements": []
     },
@@ -202,6 +229,7 @@
       "semester": 4,
       "id": "ENGn213b",
       "subjectName": "Advanced Computer Systems Implementation",
+      "subjectNameAr": "استخدامات أنظمة الحاسب المتقدمة",
       "creditHours": 3,
       "requirements": ["CMPn010"]
     },
@@ -209,6 +237,7 @@
       "semester": 4,
       "id": "MTHn103b",
       "subjectName": "Mathematics 3",
+      "subjectNameAr": "رياضيات (3)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     }
@@ -219,6 +248,7 @@
       "type": 1,
       "id": "CIVn160",
       "subjectName": "Summer Training for level one",
+      "subjectNameAr": "التدريب الصيفي للمستوى الأول",
       "creditHours": 0,
       "requirements": ["CIVn060"]
     }
@@ -228,6 +258,7 @@
       "semester": 5,
       "id": "CISn211",
       "subjectName": "Structural Analysis (3)",
+      "subjectNameAr": "التحليل الإنشائي (3)",
       "creditHours": 3,
       "requirements": ["CISn112"]
     },
@@ -235,6 +266,7 @@
       "semester": 5,
       "id": "CISn230",
       "subjectName": "Technical Installations in buildings",
+      "subjectNameAr": "التركيبات الفنية في المباني",
       "creditHours": 2,
       "requirements": ["CIVn101"]
     },
@@ -242,6 +274,7 @@
       "semester": 5,
       "id": "CISn212",
       "subjectName": "Reinforced Concrete (1)",
+      "subjectNameAr": "الخرسانة المسلحة (1)",
       "creditHours": 3,
       "requirements": ["CISn112", "CISn113"]
     },
@@ -249,13 +282,15 @@
       "semester": 5,
       "id": "MTHn105b",
       "subjectName": "Mathematics 5",
+      "subjectNameAr": "رياضيات 5 (التحليل العددي)",
       "creditHours": 3,
       "requirements": ["MTHn103b"]
     },
     {
       "semester": 5,
       "id": "MNFn211",
-      "subjectName": "Fluid mechanics",
+      "subjectName": "Fluid Mechanics",
+      "subjectNameAr": "ميكانيكا الموائع",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -263,6 +298,7 @@
       "semester": 5,
       "id": "CIPn210",
       "subjectName": "Soil Mechanics (1)",
+      "subjectNameAr": "ميكانيكا التربة (1)",
       "creditHours": 2,
       "requirements": ["CISn112", "CISn113"]
     }
@@ -272,6 +308,7 @@
       "semester": 6,
       "id": "CISn220",
       "subjectName": "Structural Analysis (4)",
+      "subjectNameAr": "التحليل الإنشائي (4)",
       "creditHours": 3,
       "requirements": ["CISn211"]
     },
@@ -279,13 +316,15 @@
       "semester": 6,
       "id": "CISn213",
       "subjectName": "Reinforced Concrete (2)",
+      "subjectNameAr": "الخرسانة المسلحة (2)",
       "creditHours": 3,
       "requirements": ["CISn212"]
     },
     {
       "semester": 6,
       "id": "MTHn107",
-      "subjectName": "Mathematics 7",
+      "subjectName": "Mathematics-7 (Introduction to Probability and Statistics)",
+      "subjectNameAr": "رياضيات 7 (مقدمة لنظرية الاحتمالات والإحصاء)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     },
@@ -293,6 +332,7 @@
       "semester": 6,
       "id": "ENGn311a",
       "subjectName": "Engineering Economy",
+      "subjectNameAr": "الاقتصاد الهندسي",
       "creditHours": 2,
       "requirements": []
     },
@@ -300,6 +340,7 @@
       "semester": 6,
       "id": "CIPn212",
       "subjectName": "Soil Mechanics (2)",
+      "subjectNameAr": "ميكانيكا التربة (2)",
       "creditHours": 2,
       "requirements": ["CIPn210"]
     },
@@ -307,6 +348,7 @@
       "semester": 6,
       "id": "CISn322",
       "subjectName": "Steel Structures (1)",
+      "subjectNameAr": "المنشآت المعدنية (1)",
       "creditHours": 3,
       "requirements": ["CISn112", "CISn114"]
     }
@@ -317,6 +359,7 @@
       "type": 1,
       "id": "CISn260",
       "subjectName": "Industrial Training -1",
+      "subjectNameAr": "تدريب صناعي (1)",
       "creditHours": 0,
       "requirements": ["CIVn160"]
     }
@@ -326,6 +369,7 @@
       "semester": 7,
       "id": "CIPn211",
       "subjectName": "Highways & Airports Engineering (1)",
+      "subjectNameAr": "هندسة الطرق والمطارات (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -333,6 +377,7 @@
       "semester": 7,
       "id": "CISn328",
       "subjectName": "Sustainability in the Construction Industry",
+      "subjectNameAr": "الاستدامة في صناعة التشييد",
       "creditHours": 2,
       "requirements": []
     },
@@ -340,6 +385,7 @@
       "semester": 7,
       "id": "CISn325",
       "subjectName": "Steel Structures (2)",
+      "subjectNameAr": "المنشآت المعدنية (2)",
       "creditHours": 3,
       "requirements": ["CISn322"]
     },
@@ -347,6 +393,7 @@
       "semester": 7,
       "id": "CISn323",
       "subjectName": "Reinforced Concrete (3)",
+      "subjectNameAr": "الخرسانة المسلحة (3)",
       "creditHours": 3,
       "requirements": ["CISn213"]
     },
@@ -354,6 +401,7 @@
       "semester": 7,
       "id": "CISn326",
       "subjectName": "Construction Project Management",
+      "subjectNameAr": "إدارة المشروعات الإنشائية",
       "creditHours": 3,
       "requirements": []
     },
@@ -366,6 +414,7 @@
           "semester": 7,
           "id": "GENn351",
           "subjectName": "Technical English",
+          "subjectNameAr": "لغة إنجليزية فنية",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 35
@@ -374,6 +423,7 @@
           "semester": 7,
           "id": "GENn352",
           "subjectName": "Risk Management",
+          "subjectNameAr": "إدارة المخاطر",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 35
@@ -382,6 +432,7 @@
           "semester": 7,
           "id": "GENn353",
           "subjectName": "Industrial Psychology",
+          "subjectNameAr": "علم النفس الصناعي",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -395,6 +446,7 @@
       "semester": 8,
       "id": "CISn324",
       "subjectName": "Reinforced Concrete (4)",
+      "subjectNameAr": "الخرسانة المسلحة (4)",
       "creditHours": 3,
       "requirements": ["CISn323"]
     },
@@ -402,6 +454,7 @@
       "semester": 8,
       "id": "CISn329",
       "subjectName": "Construction Planning and Scheduling",
+      "subjectNameAr": "تخطيط وجدولة البناء",
       "creditHours": 3,
       "requirements": ["CISn326", "CISn328"]
     },
@@ -409,6 +462,7 @@
       "semester": 8,
       "id": "CIPn311",
       "subjectName": "Sanitary Engineering (1)",
+      "subjectNameAr": "الهندسة الصحية (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -416,6 +470,7 @@
       "semester": 8,
       "id": "CISn327",
       "subjectName": "Quantity Surveying and Specifications",
+      "subjectNameAr": "حصر الكميات والمواصفات",
       "creditHours": 3,
       "requirements": ["CISn213"]
     },
@@ -423,6 +478,7 @@
       "semester": 8,
       "id": "CIPn310",
       "subjectName": "Foundations (1)",
+      "subjectNameAr": "الأساسات (1)",
       "creditHours": 3,
       "requirements": ["CISn212", "CIPn212"]
     },
@@ -435,6 +491,7 @@
           "semester": 8,
           "id": "CISn330",
           "subjectName": "Structural Dynamics",
+          "subjectNameAr": "ديناميكا الإنشاءات",
           "creditHours": 3,
           "requirements": ["CISn220"],
           "optionalSetId": 33
@@ -443,6 +500,7 @@
           "semester": 8,
           "id": "CISn331",
           "subjectName": "Advanced Topics in Structural Engineering",
+          "subjectNameAr": "موضوعات متقدمة في الهندسة الإنشائية",
           "creditHours": 3,
           "requirements": ["CISn220"],
           "optionalSetId": 33
@@ -451,6 +509,7 @@
           "semester": 8,
           "id": "CISn332",
           "subjectName": "Steel Bridges",
+          "subjectNameAr": "الكباري المعدنية",
           "creditHours": 3,
           "requirements": ["CISn325"],
           "optionalSetId": 33
@@ -459,6 +518,7 @@
           "semester": 8,
           "id": "CISn333",
           "subjectName": "Inspection and Maintenance of Structures",
+          "subjectNameAr": "فحص وصيانة المنشآت",
           "creditHours": 3,
           "requirements": ["CISn114"],
           "optionalSetId": 33
@@ -467,6 +527,7 @@
           "semester": 8,
           "id": "CISn334",
           "subjectName": "Feasibility Studies and Project Evaluation",
+          "subjectNameAr": "دراسات الجدوى وتقييم المشروعات",
           "creditHours": 3,
           "requirements": ["CISn326"],
           "optionalSetId": 33
@@ -480,6 +541,7 @@
       "type": 1,
       "id": "CISn360",
       "subjectName": "Industrial Training -2",
+      "subjectNameAr": "تدريب صناعي (2)",
       "creditHours": 0,
       "requirements": ["CISn260"]
     }
@@ -489,6 +551,7 @@
       "semester": 9,
       "id": "CISn421",
       "subjectName": "Structural Analysis (5)",
+      "subjectNameAr": "التحليل الإنشائي (5)",
       "creditHours": 3,
       "requirements": ["CISn220"]
     },
@@ -496,6 +559,7 @@
       "semester": 9,
       "id": "CISn420",
       "subjectName": "Composite Materials",
+      "subjectNameAr": "المواد المركبة",
       "creditHours": 2,
       "requirements": ["CISn114"]
     },
@@ -503,6 +567,7 @@
       "semester": 9,
       "id": "CIPn411",
       "subjectName": "Foundations (2)",
+      "subjectNameAr": "الأساسات (2)",
       "creditHours": 3,
       "requirements": ["CIPn310"]
     },
@@ -515,6 +580,7 @@
           "semester": 9,
           "id": "GENn451",
           "subjectName": "Environmental Effects of Electromagnetic Waves",
+          "subjectNameAr": "التأثيرات البيئية للموجات الكهرومغناطيسية",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -524,6 +590,7 @@
           "semester": 9,
           "id": "GENn452",
           "subjectName": "Civilization and heritage",
+          "subjectNameAr": "الحضارة والتراث",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -533,6 +600,7 @@
           "semester": 9,
           "id": "GENn453b",
           "subjectName": "Marketing",
+          "subjectNameAr": "التسويق",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 45
@@ -548,6 +616,7 @@
           "semester": 9,
           "id": "CISn430",
           "subjectName": "Earthquake Engineering",
+          "subjectNameAr": "هندسة الزلازل",
           "creditHours": 3,
           "requirements": ["CISn330"],
           "optionalSetId": 43
@@ -556,6 +625,7 @@
           "semester": 9,
           "id": "CISn431",
           "subjectName": "Structural Analysis by Computer",
+          "subjectNameAr": "التحليل الإنشائي باستخدام الحاسب",
           "creditHours": 3,
           "requirements": ["CISn331"],
           "optionalSetId": 43
@@ -564,6 +634,7 @@
           "semester": 9,
           "id": "CISn432",
           "subjectName": "Special Steel Structures",
+          "subjectNameAr": "المنشآت المعدنية الخاصة",
           "creditHours": 3,
           "requirements": ["CISn332"],
           "optionalSetId": 43
@@ -572,6 +643,7 @@
           "semester": 9,
           "id": "CISn433",
           "subjectName": "Advanced Topics in Properties and Strength of Materials",
+          "subjectNameAr": "موضوعات متقدمة في خواص ومقاومة المواد",
           "creditHours": 3,
           "requirements": ["CISn333"],
           "optionalSetId": 43
@@ -580,6 +652,7 @@
           "semester": 9,
           "id": "CISn434",
           "subjectName": "Value Engineering",
+          "subjectNameAr": "الهندسة القيمية",
           "creditHours": 3,
           "requirements": ["CISn334"],
           "optionalSetId": 43
@@ -595,6 +668,7 @@
           "semester": 9,
           "id": "CIVn450",
           "subjectName": " Control on Construction Systems",
+          "subjectNameAr": "الرقابة على نظم الإنشاء",
           "creditHours": 2,
           "requirements": ["CIVn101"],
           "optionalSetId": 455
@@ -603,6 +677,7 @@
           "semester": 9,
           "id": "CIVn451",
           "subjectName": "Coast protection Engineering",
+          "subjectNameAr": "هندسة حماية الشواطئ",
           "creditHours": 2,
           "requirements": ["CISn111"],
           "optionalSetId": 455
@@ -611,6 +686,7 @@
           "semester": 9,
           "id": "CIVn452",
           "subjectName": "Structural Risk Analysis",
+          "subjectNameAr": "تحليل المخاطر الإنشائية",
           "creditHours": 2,
           "requirements": ["MTHn107"],
           "optionalSetId": 455
@@ -619,6 +695,7 @@
           "semester": 9,
           "id": "CIVn453",
           "subjectName": "Infrastructure Engineering",
+          "subjectNameAr": "هندسة البنية التحتية",
           "creditHours": 2,
           "requirements": ["CIVn101"],
           "optionalSetId": 455
@@ -627,6 +704,7 @@
           "semester": 9,
           "id": "CIVn454",
           "subjectName": "Human Resources Management",
+          "subjectNameAr": "إدارة الموارد البشرية",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 455
@@ -639,6 +717,7 @@
       "semester": 10,
       "id": "CISn423",
       "subjectName": "Information Technology in Construction",
+      "subjectNameAr": "تكنولوجيا المعلومات في التشييد",
       "creditHours": 3,
       "requirements": ["CISn326"]
     },
@@ -646,6 +725,7 @@
       "semester": 10,
       "id": "CISn422",
       "subjectName": "Reinforced Concrete (5)",
+      "subjectNameAr": "الخرسانة المسلحة (5)",
       "creditHours": 3,
       "requirements": ["CISn324"]
     },
@@ -653,6 +733,7 @@
       "semester": 10,
       "id": "CISn410",
       "subjectName": "Earth Retaining Structures",
+      "subjectNameAr": "المنشآت الساندة للتربة",
       "creditHours": 3,
       "requirements": ["CIPn411"]
     },
@@ -660,6 +741,7 @@
       "semester": 10,
       "id": "CISn461",
       "subjectName": "Graduation Project",
+      "subjectNameAr": "مشروع التخرج",
       "creditHours": 4,
       "requirements": [],
       "conditions": ["132 CREDIT"]
@@ -673,6 +755,7 @@
           "semester": 10,
           "id": "CIVn450",
           "subjectName": " Control on Construction Systems",
+          "subjectNameAr": "الرقابة على نظم الإنشاء",
           "creditHours": 2,
           "requirements": ["CIVn101"],
           "optionalSetId": 456
@@ -681,6 +764,7 @@
           "semester": 10,
           "id": "CIVn451",
           "subjectName": "Coast protection Engineering",
+          "subjectNameAr": "هندسة حماية الشواطئ",
           "creditHours": 2,
           "requirements": ["CISn111"],
           "optionalSetId": 456
@@ -689,6 +773,7 @@
           "semester": 10,
           "id": "CIVn452",
           "subjectName": "Structural Risk Analysis",
+          "subjectNameAr": "تحليل المخاطر الإنشائية",
           "creditHours": 2,
           "requirements": ["MTHn107"],
           "optionalSetId": 456
@@ -697,6 +782,7 @@
           "semester": 10,
           "id": "CIVn453",
           "subjectName": "Infrastructure Engineering",
+          "subjectNameAr": "هندسة البنية التحتية",
           "creditHours": 2,
           "requirements": ["CIVn101"],
           "optionalSetId": 456
@@ -705,6 +791,7 @@
           "semester": 10,
           "id": "CIVn454",
           "subjectName": "Human Resources Management",
+          "subjectNameAr": "إدارة الموارد البشرية",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 456

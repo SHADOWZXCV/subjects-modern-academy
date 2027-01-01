@@ -4,6 +4,7 @@
       "semester": 1,
       "id": "CHEn001",
       "subjectName": "Chemistry",
+      "subjectNameAr": "الكيمياء",
       "creditHours": 3,
       "requirements": []
     },
@@ -11,6 +12,7 @@
       "semester": 1,
       "id": "MNFn003",
       "subjectName": "Principles of Production Engineering",
+      "subjectNameAr": "مبادئ هندسة الإنتاج",
       "creditHours": 3,
       "requirements": []
     },
@@ -18,6 +20,7 @@
       "semester": 1,
       "id": "GENn042",
       "subjectName": "English Language",
+      "subjectNameAr": "لغة إنجليزية",
       "creditHours": 2,
       "requirements": []
     },
@@ -25,6 +28,7 @@
       "semester": 1,
       "id": "MNFn001",
       "subjectName": "Engineering Graphics-1",
+      "subjectNameAr": "رسم هندسي 1 (تخطيطات هندسية 1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -32,6 +36,7 @@
       "semester": 1,
       "id": "MECn001",
       "subjectName": "Mechanics-1",
+      "subjectNameAr": "ميكانيكا (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -39,6 +44,7 @@
       "semester": 1,
       "id": "MTHn001",
       "subjectName": "Mathematics-1 (Algebra and Calculus)",
+      "subjectNameAr": "رياضيات 1 (الجبر وعلم التفاضل)",
       "creditHours": 3,
       "requirements": []
     },
@@ -46,6 +52,7 @@
       "semester": 1,
       "id": "PHYn001",
       "subjectName": "Physics-1",
+      "subjectNameAr": "فيزياء (1)",
       "creditHours": 3,
       "requirements": []
     }
@@ -55,6 +62,7 @@
       "semester": 2,
       "id": "CMPn010",
       "subjectName": "Program Design and Computer Languages",
+      "subjectNameAr": "تصميم البرامج ولغات الحاسب",
       "creditHours": 4,
       "requirements": []
     },
@@ -62,6 +70,7 @@
       "semester": 2,
       "id": "GENn041",
       "subjectName": "Contemporary Social Issues",
+      "subjectNameAr": "قضايا اجتماعية معاصرة",
       "creditHours": 2,
       "requirements": []
     },
@@ -69,6 +78,7 @@
       "semester": 2,
       "id": "GENn043",
       "subjectName": "History of Engineering and Technology",
+      "subjectNameAr": "تاريخ الهندسة والتكنولوجيا",
       "creditHours": 2,
       "requirements": []
     },
@@ -76,6 +86,7 @@
       "semester": 2,
       "id": "MNFn002",
       "subjectName": "Engineering Graphics-2",
+      "subjectNameAr": "رسم هندسي 2 (تخطيطات هندسية 2)",
       "creditHours": 2,
       "requirements": ["MNFn001"]
     },
@@ -83,6 +94,7 @@
       "semester": 2,
       "id": "MECn002",
       "subjectName": "Mechanics-2",
+      "subjectNameAr": "ميكانيكا (2)",
       "creditHours": 2,
       "requirements": ["MECn001"]
     },
@@ -90,6 +102,7 @@
       "semester": 2,
       "id": "MTHn002",
       "subjectName": "Mathematics-2",
+      "subjectNameAr": "رياضيات 2 (التكامل والهندسة التحليلية)",
       "creditHours": 3,
       "requirements": ["MTHn001"]
     },
@@ -97,6 +110,7 @@
       "semester": 2,
       "id": "PHYn002",
       "subjectName": "Physics-2",
+      "subjectNameAr": "فيزياء (2)",
       "creditHours": 3,
       "requirements": ["PHYn001"]
     }
@@ -107,6 +121,7 @@
       "type": 1,
       "id": "ARCn060",
       "subjectName": "Summer Training for level zero",
+      "subjectNameAr": "التدريب الصيفي للمستوى صفر",
       "creditHours": 0,
       "requirements": []
     }
@@ -116,13 +131,15 @@
       "semester": 3,
       "id": "ARCn111",
       "subjectName": "Architectural Construction-1",
+      "subjectNameAr": "إنشاء معماري (1)",
       "creditHours": 3,
       "requirements": []
     },
     {
       "semester": 3,
       "id": "ARCn115",
-      "subjectName": "Propoerties & Resistance of Materials",
+      "subjectName": "Properties & Resistance of Materials",
+      "subjectNameAr": "خواص المواد ومقاومة المواد",
       "creditHours": 2,
       "requirements": []
     },
@@ -130,6 +147,7 @@
       "semester": 3,
       "id": "ARCn116",
       "subjectName": "Surveying",
+      "subjectNameAr": "المساحة",
       "creditHours": 2,
       "requirements": []
     },
@@ -137,6 +155,7 @@
       "semester": 3,
       "id": "ARCn120",
       "subjectName": "Theories of Architecture-1",
+      "subjectNameAr": "نظريات العمارة (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -144,6 +163,7 @@
       "semester": 3,
       "id": "ARCn121",
       "subjectName": "Architectural Design-1",
+      "subjectNameAr": "تصميم معماري (1)",
       "creditHours": 3,
       "requirements": ["ARCn060"]
     },
@@ -151,6 +171,7 @@
       "semester": 3,
       "id": "ARCn123",
       "subjectName": "Visual Training-1",
+      "subjectNameAr": "تدريب بصري (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -158,6 +179,7 @@
       "semester": 3,
       "id": "GENn142b",
       "subjectName": "Technical Report Writing",
+      "subjectNameAr": "كتابة تقارير فنية",
       "creditHours": 2,
       "requirements": []
     }
@@ -167,6 +189,7 @@
       "semester": 4,
       "id": "ARCn112",
       "subjectName": "Architectural Construction-2",
+      "subjectNameAr": "إنشاء معماري (2)",
       "creditHours": 3,
       "requirements": ["ARCn111"]
     },
@@ -174,6 +197,7 @@
       "semester": 4,
       "id": "ARCn114",
       "subjectName": "Computer Applications-1",
+      "subjectNameAr": "تطبيقات حاسب (1)",
       "creditHours": 3,
       "requirements": ["CMPn010"]
     },
@@ -181,6 +205,7 @@
       "semester": 4,
       "id": "ARCn117",
       "subjectName": "Theory of Structures",
+      "subjectNameAr": "نظرية الإنشاءات",
       "creditHours": 2,
       "requirements": []
     },
@@ -188,6 +213,7 @@
       "semester": 4,
       "id": "ARCn122",
       "subjectName": "Architectural Design-2",
+      "subjectNameAr": "تصميم معماري (2)",
       "creditHours": 3,
       "requirements": ["ARCn121"]
     },
@@ -195,6 +221,7 @@
       "semester": 4,
       "id": "ARCn124",
       "subjectName": "Skiagraphy perspective",
+      "subjectNameAr": "الظل والمنظور",
       "creditHours": 2,
       "requirements": []
     },
@@ -202,6 +229,7 @@
       "semester": 4,
       "id": "ARCn141",
       "subjectName": "History of Architecture-1",
+      "subjectNameAr": "تاريخ العمارة (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -209,6 +237,7 @@
       "semester": 4,
       "id": "MTHn107",
       "subjectName": "Mathematics-7 (Introduction to Probability and Statistics)",
+      "subjectNameAr": "رياضيات 7 (مقدمة لنظرية الاحتمالات والإحصاء)",
       "creditHours": 3,
       "requirements": ["MTHn002"]
     }
@@ -219,6 +248,7 @@
       "type": 1,
       "id": "ARCn160",
       "subjectName": "Summer Training for level one",
+      "subjectNameAr": "التدريب الصيفي للمستوى الأول",
       "creditHours": 0,
       "requirements": ["ARCn060"]
     }
@@ -228,6 +258,7 @@
       "semester": 5,
       "id": "ARCn210",
       "subjectName": "Building Technology",
+      "subjectNameAr": "تكنولوجيا البناء",
       "creditHours": 2,
       "requirements": []
     },
@@ -235,6 +266,7 @@
       "semester": 5,
       "id": "ARCn211",
       "subjectName": "Architectural Construction & Building materials-1",
+      "subjectNameAr": "إنشاء معماري ومواد البناء (1)",
       "creditHours": 3,
       "requirements": ["ARCn112"]
     },
@@ -242,6 +274,7 @@
       "semester": 5,
       "id": "ARCn214",
       "subjectName": "Reinforced concrete & steel structures",
+      "subjectNameAr": "الخرسانة المسلحة والمنشآت المعدنية",
       "creditHours": 2,
       "requirements": ["ARCn117"]
     },
@@ -249,6 +282,7 @@
       "semester": 5,
       "id": "ARCn217",
       "subjectName": "Computer Applications-2",
+      "subjectNameAr": "تطبيقات الحاسب (2)",
       "creditHours": 3,
       "requirements": ["ARCn114"]
     },
@@ -256,6 +290,7 @@
       "semester": 5,
       "id": "ARCn222",
       "subjectName": "Architectural Design-3",
+      "subjectNameAr": "تصميم معماري (3)",
       "creditHours": 3,
       "requirements": ["ARCn122"]
     },
@@ -263,6 +298,7 @@
       "semester": 5,
       "id": "ARCn227",
       "subjectName": "Theories of Architecture-2",
+      "subjectNameAr": "نظريات العمارة (2)",
       "creditHours": 2,
       "requirements": ["ARCn120"]
     },
@@ -270,6 +306,7 @@
       "semester": 5,
       "id": "GENn141b",
       "subjectName": "Presentation Skills",
+      "subjectNameAr": "مهارات العرض",
       "creditHours": 2,
       "requirements": []
     }
@@ -279,6 +316,7 @@
       "semester": 6,
       "id": "ARCn212",
       "subjectName": "Architectural Construction & Building materials-2",
+      "subjectNameAr": "إنشاء معماري ومواد البناء (2)",
       "creditHours": 3,
       "requirements": ["ARCn211"]
     },
@@ -286,6 +324,7 @@
       "semester": 6,
       "id": "ARCn215",
       "subjectName": "Foundation",
+      "subjectNameAr": "الأساسات",
       "creditHours": 2,
       "requirements": ["ARCn214"]
     },
@@ -293,6 +332,7 @@
       "semester": 6,
       "id": "ARCn216",
       "subjectName": "Environmental Control",
+      "subjectNameAr": "تحكم بيئي",
       "creditHours": 2,
       "requirements": ["ARCn210"]
     },
@@ -300,6 +340,7 @@
       "semester": 6,
       "id": "ARCn223",
       "subjectName": "Architectural Design-4",
+      "subjectNameAr": "تصميم معماري (4)",
       "creditHours": 3,
       "requirements": ["ARCn222"]
     },
@@ -307,6 +348,7 @@
       "semester": 6,
       "id": "ARCn225",
       "subjectName": "Visual Training-2",
+      "subjectNameAr": "تدريب بصري (2)",
       "creditHours": 2,
       "requirements": ["ARCn123"]
     },
@@ -314,6 +356,7 @@
       "semester": 6,
       "id": "ARCn241",
       "subjectName": "History of Architecture-2",
+      "subjectNameAr": "تاريخ العمارة (2)",
       "creditHours": 2,
       "requirements": ["ARCn141"]
     },
@@ -321,6 +364,7 @@
       "semester": 6,
       "id": "GENn341d",
       "subjectName": "Project Management",
+      "subjectNameAr": "إدارة المشروعات",
       "creditHours": 2,
       "requirements": []
     }
@@ -331,6 +375,7 @@
       "type": 1,
       "id": "ARCn260",
       "subjectName": "Architecture Training -1",
+      "subjectNameAr": "تدريب معماري (1)",
       "creditHours": 0,
       "requirements": ["ARCn211", "ARCn160"],
       "conditions": ["66 Credits"]
@@ -341,6 +386,7 @@
       "semester": 7,
       "id": "ARCn321",
       "subjectName": "Architectural Design-5",
+      "subjectNameAr": "تصميم معماري (5)",
       "creditHours": 3,
       "requirements": ["ARCn223"]
     },
@@ -348,6 +394,7 @@
       "semester": 7,
       "id": "ARCn323",
       "subjectName": "Housing & City Planning-1",
+      "subjectNameAr": "الإسكان وتخطيط المدن (1)",
       "creditHours": 2,
       "requirements": []
     },
@@ -355,6 +402,7 @@
       "semester": 7,
       "id": "ARCn310",
       "subjectName": "Technical Installations in buildings-1",
+      "subjectNameAr": "التركيبات الفنية في المباني (1)",
       "creditHours": 2,
       "requirements": ["ARCn212"]
     },
@@ -362,6 +410,7 @@
       "semester": 7,
       "id": "ARCn325",
       "subjectName": "Theories of Architecture and Arts",
+      "subjectNameAr": "نظريات العمارة والفنون",
       "creditHours": 2,
       "requirements": ["ARCn227"]
     },
@@ -369,6 +418,7 @@
       "semester": 7,
       "id": "ARCn312",
       "subjectName": "Working Drawing & Construction Methods-1",
+      "subjectNameAr": "التصميمات التنفيذية وطرق الإنشاء (1)",
       "creditHours": 3,
       "requirements": ["ARCn212"]
     },
@@ -381,6 +431,7 @@
           "semester": 7,
           "id": "GENn351d",
           "subjectName": "Technical English",
+          "subjectNameAr": "لغة إنجليزية فنية",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": ["GENn042"],
@@ -390,6 +441,7 @@
           "semester": 7,
           "id": "GENn352a",
           "subjectName": "Risk Management",
+          "subjectNameAr": "إدارة المخاطر",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 123
@@ -398,6 +450,7 @@
           "semester": 7,
           "id": "GENn353",
           "subjectName": "Industrial Psychology",
+          "subjectNameAr": "علم النفس الصناعي",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -414,6 +467,7 @@
           "semester": 7,
           "id": "ARCn334",
           "subjectName": "Advanced Studies in Interior Design",
+          "subjectNameAr": "دراسات متقدمة في التصميم الداخلي",
           "creditHours": 2,
           "requirements": ["ARCn123"],
           "optionalSetId": 124
@@ -422,6 +476,7 @@
           "semester": 7,
           "id": "ARCn335",
           "subjectName": "Landscape Design",
+          "subjectNameAr": "تصميم المواقع وتنسيق الحدائق",
           "creditHours": 2,
           "requirements": ["ARCn223"],
           "optionalSetId": 124
@@ -430,6 +485,7 @@
           "semester": 7,
           "id": "ARCn336",
           "subjectName": "Simulation Programs & Architecture",
+          "subjectNameAr": "برامج المحاكاة والعمارة",
           "creditHours": 2,
           "requirements": ["ARCn216", "ARCn217"],
           "optionalSetId": 124
@@ -442,6 +498,7 @@
       "semester": 8,
       "id": "ARCn322",
       "subjectName": "Architectural Design-6",
+      "subjectNameAr": "تصميم معماري (6)",
       "creditHours": 3,
       "requirements": ["ARCn321"]
     },
@@ -449,6 +506,7 @@
       "semester": 8,
       "id": "ARCn340",
       "subjectName": "History of Architecture-3",
+      "subjectNameAr": "تاريخ العمارة (3)",
       "creditHours": 2,
       "requirements": ["ARCn241"]
     },
@@ -456,6 +514,7 @@
       "semester": 8,
       "id": "ENGn213",
       "subjectName": "Advanced Computer Systems Implementation",
+      "subjectNameAr": "استخدامات أنظمة الحاسب المتقدمة",
       "creditHours": 3,
       "requirements": ["CMPn010"]
     },
@@ -463,6 +522,7 @@
       "semester": 8,
       "id": "ARCn324",
       "subjectName": "Housing & City Planning-2",
+      "subjectNameAr": "الإسكان وتخطيط المدن (2)",
       "creditHours": 2,
       "requirements": ["ARCn323"]
     },
@@ -470,6 +530,7 @@
       "semester": 8,
       "id": "ARCn311",
       "subjectName": "Technical Installations in buildings-2",
+      "subjectNameAr": "التركيبات الفنية في المباني (2)",
       "creditHours": 2,
       "requirements": ["ARCn310"]
     },
@@ -477,18 +538,20 @@
       "semester": 8,
       "id": "ARCn313",
       "subjectName": "Working Drawing & Construction Methods-2",
+      "subjectNameAr": "التصميمات التنفيذية وطرق الإنشاء (2)",
       "creditHours": 3,
       "requirements": ["ARCn312"]
     },
     {
       "semester": 8,
       "id": 125,
-      "optionalSet": ["ARCn322", "ARCn333", "ARCn331"],
+      "optionalSet": ["ARCn333", "ARCn332", "ARCn331"],
       "list": [
         {
           "semester": 8,
           "id": "ARCn333",
           "subjectName": "Building technology and structure systems",
+          "subjectNameAr": "تكنولوجيا البناء ونظم الإنشاء",
           "creditHours": 2,
           "requirements": ["ARCn210"],
           "optionalSetId": 125
@@ -497,6 +560,7 @@
           "semester": 8,
           "id": "ARCn332",
           "subjectName": "Design, Environmental planning and power",
+          "subjectNameAr": "التصميم والتخطيط البيئي والطاقة",
           "creditHours": 2,
           "requirements": ["ARCn216"],
           "optionalSetId": 125
@@ -505,6 +569,7 @@
           "semester": 8,
           "id": "ARCn331",
           "subjectName": "Sustainable Architecture",
+          "subjectNameAr": "العمارة المستدامة",
           "creditHours": 2,
           "requirements": ["ARCn216"],
           "optionalSetId": 125
@@ -518,6 +583,7 @@
       "type": 1,
       "id": "ARCn360",
       "subjectName": "Industrial Training -2",
+      "subjectNameAr": "تدريب صناعي (2)",
       "creditHours": 0,
       "requirements": ["ARCn260", "ARCn312"],
       "conditions": ["99 Credits"]
@@ -528,6 +594,7 @@
       "semester": 9,
       "id": "ARCn421",
       "subjectName": "Architectural Design-7",
+      "subjectNameAr": "تصميم معماري (7)",
       "creditHours": 3,
       "requirements": ["ARCn322", "ARCn360"]
     },
@@ -535,6 +602,7 @@
       "semester": 9,
       "id": "ARCn422",
       "subjectName": "City Planning",
+      "subjectNameAr": "تخطيط مدن",
       "creditHours": 3,
       "requirements": ["ARCn324"]
     },
@@ -542,6 +610,7 @@
       "semester": 9,
       "id": "ARCn423",
       "subjectName": "Urban Design",
+      "subjectNameAr": "تصميم حضري",
       "creditHours": 3,
       "requirements": ["ARCn324"]
     },
@@ -549,6 +618,7 @@
       "semester": 9,
       "id": "ENGn311b",
       "subjectName": "Engineering Economy",
+      "subjectNameAr": "الاقتصاد الهندسي",
       "creditHours": 2,
       "requirements": []
     },
@@ -556,6 +626,7 @@
       "semester": 9,
       "id": "ARCn460",
       "subjectName": "Graduation Project-A",
+      "subjectNameAr": "مشروع التخرج (1)",
       "creditHours": 1,
       "requirements": ["ARCn322"],
       "conditions": ["132 Credits"]
@@ -569,6 +640,7 @@
           "semester": 9,
           "id": "ARCn430",
           "subjectName": "Aesthetics and Formations",
+          "subjectNameAr": "الجماليات والتشكيل",
           "creditHours": 2,
           "requirements": ["ARCn340"],
           "optionalSetId": 128
@@ -577,6 +649,7 @@
           "semester": 9,
           "id": "ARCn437",
           "subjectName": "Architecture & Human Studies",
+          "subjectNameAr": "العمارة والدراسات الإنسانية",
           "creditHours": 2,
           "requirements": ["ARCn122"],
           "optionalSetId": 128
@@ -585,6 +658,7 @@
           "semester": 9,
           "id": "ARCn436",
           "subjectName": "Design Methodology",
+          "subjectNameAr": "تصميم منهجي",
           "creditHours": 2,
           "requirements": ["ARCn122"],
           "optionalSetId": 128
@@ -600,6 +674,7 @@
           "semester": 9,
           "id": "GENn451",
           "subjectName": "Environmental Effects of Electromagnetic Waves",
+          "subjectNameAr": "التأثيرات البيئية للموجات الكهرومغناطيسية",
           "creditHours": 2,
           "note": "not registered in the system",
           "requirements": [],
@@ -609,6 +684,7 @@
           "semester": 9,
           "id": "GENn452a",
           "subjectName": "Civilization and heritage",
+          "subjectNameAr": "الحضارة والتراث",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 127
@@ -617,6 +693,7 @@
           "semester": 9,
           "id": "GENn453",
           "subjectName": "Marketing",
+          "subjectNameAr": "التسويق",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 127
@@ -629,6 +706,7 @@
       "semester": 10,
       "id": "ARCn411",
       "subjectName": "Working Drawing & Construction Documents",
+      "subjectNameAr": "التصميمات التنفيذية ومستندات التنفيذ",
       "creditHours": 3,
       "requirements": ["ARCn313"]
     },
@@ -636,6 +714,7 @@
       "semester": 10,
       "id": "ENGn312",
       "subjectName": "Engineering Laws and Professional ethics",
+      "subjectNameAr": "القوانين الهندسية وأخلاقيات المهنة",
       "creditHours": 2,
       "requirements": []
     },
@@ -643,6 +722,7 @@
       "semester": 10,
       "id": "ARCn461",
       "subjectName": "Graduation Project-B",
+      "subjectNameAr": "مشروع التخرج (2)",
       "creditHours": 4,
       "requirements": ["ARCn421", "ARCn460"]
     },
@@ -655,6 +735,7 @@
           "semester": 10,
           "id": "ARCn431",
           "subjectName": "Advanced Building Economics",
+          "subjectNameAr": "اقتصاديات البناء المتقدمة",
           "creditHours": 2,
           "requirements": ["ARCn313"],
           "optionalSetId": 129
@@ -663,6 +744,7 @@
           "semester": 10,
           "id": "ARCn432",
           "subjectName": "Architecture Criticism",
+          "subjectNameAr": "النقد المعماري",
           "creditHours": 2,
           "requirements": ["ARCn340"],
           "optionalSetId": 129
@@ -671,6 +753,7 @@
           "semester": 10,
           "id": "ARCn435",
           "subjectName": "Urban & Environmental Conservation",
+          "subjectNameAr": "الحفاظ العمراني والبيئي",
           "creditHours": 2,
           "requirements": ["ARCn324"],
           "optionalSetId": 129
@@ -686,6 +769,7 @@
           "semester": 10,
           "id": "ARCn438",
           "subjectName": "Housing in developing countries",
+          "subjectNameAr": "الإسكان في الدول النامية",
           "creditHours": 2,
           "requirements": ["ARCn323"],
           "optionalSetId": 130
@@ -694,6 +778,7 @@
           "semester": 10,
           "id": "ARCn433",
           "subjectName": "Modern Building Systems and Materials",
+          "subjectNameAr": "نظم ومواد البناء الحديثة",
           "creditHours": 2,
           "requirements": [],
           "optionalSetId": 130
@@ -702,6 +787,7 @@
           "semester": 10,
           "id": "ARCn434",
           "subjectName": "Urban Renewal",
+          "subjectNameAr": "التجديد والارتقاء الحضري",
           "creditHours": 2,
           "requirements": ["ARCn323"],
           "optionalSetId": 130
